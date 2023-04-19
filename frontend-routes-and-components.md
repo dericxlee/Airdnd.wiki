@@ -14,11 +14,11 @@
   * `ListingShow`
 * `/listings/:listingId/edit`
   * `ListingForm`
-* `/listings/:listingId/booking`
+* `/booking/new`
   * `BookingForm`
-* `/listings/:listingId/booking/:bookingId/`
+* `/bookings/:bookingId/`
   * `BookingShow`
-* `/listings/:listingId/booking/edit`
+* `/booking/:bookingId/edit`
   * `BookingForm`
 
 
