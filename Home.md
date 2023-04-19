@@ -1,6 +1,6 @@
 Welcome to the AirDnD wiki!
 
-# AirDnD Proposal
+# AirDnD Design Documents
 
 + [Feature List](features)
 + [Database Schema](database-schema)
