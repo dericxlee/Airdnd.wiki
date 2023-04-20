@@ -2,7 +2,9 @@ Welcome to the AirDnD wiki!
 
 # AirDnD Design Documents
 
-+ [Feature List](features)
+[Live Link](www.google.com)
+
++ [Feature List](features-list)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
