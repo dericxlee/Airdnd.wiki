@@ -12,10 +12,9 @@
   * `ListingForm`
 * `/listings/:listingId`
   * `ListingShow`
+  * `BookingForm`
 * `/listings/:listingId/edit`
   * `ListingForm`
-* `/booking/new`
-  * `BookingForm`
 * `/bookings/:bookingId/`
   * `BookingShow`
 * `/booking/:bookingId/edit`
