@@ -13,6 +13,7 @@
 * `/listings/:listingId`
   * `ListingShow`
   * `BookingForm`
+  * `ReviewIndex`
 * `/listings/:listingId/edit`
   * `ListingForm`
 * `/bookings/:bookingId/`
