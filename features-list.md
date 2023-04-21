@@ -10,12 +10,12 @@ AirDnD, an AirBnB clone, is an application where travellers can sign up and book
 * User can login and logout
 * User cannot access website functionalities (listing, booking) unless logged in 
 
-## 3. Listings (2 days)
+## 3. Listings (2 days, CRUD)
 * User can create listing
 * User can edit/update homestay information
 * User can view listing show page
 
-## 4. Bookings (2 days)
+## 4. Bookings (2 days, CRUD)
 * User can create booking
 * User can delete/cancel booking
 * Homestay host can view booking show page
@@ -25,7 +25,7 @@ AirDnD, an AirBnB clone, is an application where travellers can sign up and book
 * User can filter listings by distance
 * Distance from homestay is included in listing details
 
-## 6. Reviews (2 days)
+## 6. Reviews (2 days, CRUD)
 * User can create review of homestay
 * User can view homestay information in listing show page
 * User can edit/update review
